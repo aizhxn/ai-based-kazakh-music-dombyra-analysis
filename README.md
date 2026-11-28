@@ -29,7 +29,7 @@ dombyra_sounds/
 └── results/
     ├── Ata Tolgauy - Nurgisa Tlendiev_waveform.png
     ├── Ata Tolgauy - Nurgisa Tlendiev_spectrogram.png
-    ├── Ata Tolgauy - Nurgisa Tlendiev_features.png
+    ├── Ata_Tolgauy_features.png
     └── application_interface.png
 ```
 
@@ -141,7 +141,7 @@ The application should start.
 
 ### Audio Feature Analysis
 
-![RMS Energy and Spectral Centroid](results/Ata Tolgauy - Nurgisa Tlendiev_features.png)
+![RMS Energy and Spectral Centroid](results/Ata_Tolgauy_features.png)
 
 ### Application Interface
 
