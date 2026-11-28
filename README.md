@@ -117,7 +117,7 @@ Place the audio file required by the application in the `recording` folder.
 
 If the application expects a specific filename or file path, make sure the file matches the path configured in `app.py`.
 
-The example recording used during development is a dombra performance of "Ata Tolgauy" by Nurgisa Tlendiyev.
+The example recording used during development is a dombyra performance of "Ata Tolgauy" by Nurgisa Tlendiyev.
 
 ### Step 7. Run the Application
 
@@ -151,7 +151,7 @@ The application should start.
 
 | Attribute | Description |
 |---|---|
-| Instrument | Dombra |
+| Instrument | Dombyra |
 | Musical piece | Ata Tolgauy |
 | Composer | Nurgisa Tlendiyev |
 | Recording | Self-recorded performance |
@@ -160,16 +160,15 @@ The application should start.
 
 This project explores the application of audio signal processing techniques to traditional Kazakh music.
 
-By analyzing a dombra performance, the application demonstrates how waveform visualization, spectrograms, and audio features can be used to examine the acoustic structure of a musical recording.
+By analyzing a dombyra performance, the application demonstrates how waveform visualization, spectrograms and audio features can be used to examine the acoustic structure of a musical recording.
 
-The project combines practical programming, audio data processing, feature extraction, and interactive visualization.
+The project combines practical programming, audio data processing, feature extraction and interactive visualization.
 
 ## Author
 
 **Aizhan K.**
 
-Bachelor's Degree in Information and Communication Technologies  
-Specialization: Network Security  
-International Information Technology University, Kazakhstan
+Bachelor's Degree in Information and Communication Technologies
+International Information Technology University
 
 GitHub: https://github.com/aizhxn
