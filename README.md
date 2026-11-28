@@ -141,7 +141,7 @@ The application should start.
 
 ### Audio Feature Analysis
 
-![RMS Energy and Spectral Centroid](results/Ata_Tolgauy_features.png)
+![RMS Energy and Spectral Centroid](results./Ata_Tolgauy_features.png)
 
 ### Application Interface
 
