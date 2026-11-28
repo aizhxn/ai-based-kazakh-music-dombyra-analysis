@@ -27,8 +27,8 @@ dombyra_sounds/
 │   └── [audio recording]
 │
 └── results/
-    ├── Ata Tolgauy - Nurgisa Tlendiev_waveform.png
-    ├── Ata Tolgauy - Nurgisa Tlendiev_spectrogram.png
+    ├── Ata_Tolgauy_waveform.png
+    ├── Ata_Tolgauy_spectrogram.png
     ├── Ata_Tolgauy_features.png
     └── application_interface.png
 ```
@@ -133,11 +133,11 @@ The application should start.
 
 ### Waveform and Active Segments
 
-![Waveform and Active Segments](results/Ata Tolgauy - Nurgisa Tlendiev_waveform.png)
+![Waveform and Active Segments](results./Ata_Tolgauy_waveform.png)
 
 ### Spectrogram
 
-![Spectrogram](results/Ata Tolgauy - Nurgisa Tlendiev_spectrogram.png)
+![Spectrogram](results./Ata_Tolgauy_spectrogram.png)
 
 ### Audio Feature Analysis
 
@@ -145,7 +145,7 @@ The application should start.
 
 ### Application Interface
 
-![Application Interface](results/application_interface.png)
+![Application Interface](results./application_interface.png)
 
 ## Audio Recording
 
