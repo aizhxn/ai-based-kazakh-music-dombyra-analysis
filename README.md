@@ -27,9 +27,9 @@ dombyra_sounds/
 │   └── [audio recording]
 │
 └── results/
-    ├── waveform.png
-    ├── spectrogram.png
-    ├── feature_analysis.png
+    ├── Ata Tolgauy - Nurgisa Tlendiev_waveform.png
+    ├── Ata Tolgauy - Nurgisa Tlendiev_spectrogram.png
+    ├── Ata Tolgauy - Nurgisa Tlendiev_features.png
     └── application_interface.png
 ```
 
@@ -58,7 +58,7 @@ Follow these steps to download and run the application on your computer.
 Alternatively, clone the repository using Git:
 
 ```powershell
-git clone https://github.com/YOUR-USERNAME/ai-based-kazakh-music-analysis.git
+git clone https://github.com/aizhxn/ai-based-kazakh-music-analysis.git
 cd ai-based-kazakh-music-analysis
 ```
 
@@ -133,7 +133,7 @@ The application should start.
 
 ### Waveform and Active Segments
 
-![Waveform and Active Segments](results/waveform.png)
+![Waveform and Active Segments](results/.png)
 
 ### Spectrogram
 
@@ -166,7 +166,7 @@ The project combines practical programming, audio data processing, feature extra
 
 ## Author
 
-**[Your Full Name]**
+**Aizhan K.**
 
 Bachelor's Degree in Information and Communication Technologies  
 Specialization: Network Security  
