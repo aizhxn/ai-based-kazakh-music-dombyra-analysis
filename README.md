@@ -58,7 +58,7 @@ Follow these steps to download and run the application on your computer.
 Alternatively, clone the repository using Git:
 
 ```powershell
-git clone https://github.com/aizhxn/ai-based-kazakh-music-analysis.git
+git clone https://github.com/aizhxn/ai-based-kazakh-music-dombyra-analysis.git
 cd ai-based-kazakh-music-analysis
 ```
 
