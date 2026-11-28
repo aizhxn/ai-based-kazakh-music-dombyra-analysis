@@ -133,15 +133,15 @@ The application should start.
 
 ### Waveform and Active Segments
 
-![Waveform and Active Segments](results/.png)
+![Waveform and Active Segments](results/Ata Tolgauy - Nurgisa Tlendiev_waveform.png)
 
 ### Spectrogram
 
-![Spectrogram](results/spectrogram.png)
+![Spectrogram](results/Ata Tolgauy - Nurgisa Tlendiev_spectrogram.png)
 
 ### Audio Feature Analysis
 
-![RMS Energy and Spectral Centroid](results/feature_analysis.png)
+![RMS Energy and Spectral Centroid](results/Ata Tolgauy - Nurgisa Tlendiev_features.png)
 
 ### Application Interface
 
@@ -172,4 +172,4 @@ Bachelor's Degree in Information and Communication Technologies
 Specialization: Network Security  
 International Information Technology University, Kazakhstan
 
-GitHub: https://github.com/YOUR-USERNAME
+GitHub: https://github.com/aizhxn
